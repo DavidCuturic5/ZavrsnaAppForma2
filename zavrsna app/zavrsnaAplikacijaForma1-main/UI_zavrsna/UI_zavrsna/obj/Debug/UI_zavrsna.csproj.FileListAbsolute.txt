@@ -1,0 +1,28 @@
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.exe.config
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.exe
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.pdb
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Form1.resources
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Form2.resources
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Posudba.resources
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Pregled.resources
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Properties.Resources.resources
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.GenerateResource.cache
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.exe
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.pdb
+C:\Users\Ucenik\source\repos\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.exe.config
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.exe.config
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.exe
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\bin\Debug\UI_zavrsna.pdb
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.AssemblyReference.cache
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.exe.config
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Form1.resources
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Form2.resources
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Posudba.resources
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Pregled.resources
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.Properties.Resources.resources
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.GenerateResource.cache
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.exe
+C:\Users\Ucenik1\Downloads\zavrsna app\zavrsnaAplikacijaForma1-main\UI_zavrsna\UI_zavrsna\obj\Debug\UI_zavrsna.pdb
